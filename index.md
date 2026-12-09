@@ -1,3 +1,8 @@
 ---
-title: Welcome to my blog!
+layout: home
+title: 学习笔记
 ---
+
+这里是 GLY1909 的学习笔记。我把第一次用 GitHub 写文章、审阅改动和发布网页的过程记在这里。
+
+这里的每篇笔记都围绕一个操作展开。第一篇关注发布前的检查，从 Markdown 预览一直到网站上的文章链接。
